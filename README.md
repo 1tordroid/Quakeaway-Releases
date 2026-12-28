@@ -20,7 +20,7 @@ You are driving home. The road in front of you folds up, the houses bend, and a 
 | What it is | The game | The unstable testing version. New things come here first, and they may break |
 | Download | [**Quakeaway 4.5.7**](https://github.com/1tordroid/Quakeaway-Releases/releases/download/v4.5.7-test1/Quakeaway-4.5.7.apk), 126 MB | [**Nightly 4.5.7**](https://github.com/1tordroid/Quakeaway-Releases/releases/download/v4.5.7-test1/Quakeaway-Nightly-4.5.7.apk), 126 MB |
 
-Both are test builds. They can stand side by side on one phone, each with its own progress. [What is new in 4.5.7](https://github.com/1tordroid/Quakeaway-Releases/releases/tag/v4.5.7-test1)
+Both are test builds. They can stand side by side on one phone, each with its own progress. VirusTotal, 28 December 2026: 0 of 67 scanners flagged either file. [What is new in 4.5.7](https://github.com/1tordroid/Quakeaway-Releases/releases/tag/v4.5.7-test1)
 
 ## Six cities to outrun
 
@@ -72,6 +72,8 @@ Outcrop, Tremor, Solaris, Gravel Fox, Tuk Turbo, Ridgeback, Bronze Bull, Comet 6
 
 ## Your phone
 
+<p align="center"><img src="docs/look/q-phone.webp" width="100%" alt="Three real screens of version 4.5.7 on a OnePlus 12: a jump clear of a black hole, a wet city street and a road with palm trees"></p>
+
 | | |
 |---|---|
 | Android | 8 or newer |
@@ -90,4 +92,4 @@ Write on [Telegram](https://t.me/Tordroid_admin) or open an [issue](https://gith
 
 <p align="center"><img src="docs/look/q-line.webp" width="100%" alt=""></p>
 
-<p align="center"><sub>The pictures were drawn by the game itself, on a computer at high quality, then cut and lettered. They are not phone screenshots, so it can look simpler on a phone.<br>Made by <a href="https://tordroid.com/">Tordroid</a>. More games on <a href="https://games.tordroid.com/">games.tordroid.com</a>.</sub></p>
+<p align="center"><sub>The three screens under “Your phone” are screenshots from a OnePlus 12. The other pictures were drawn by the game itself, on a computer at high quality, then cut and lettered, so it can look simpler on your phone.<br>Made by <a href="https://tordroid.com/">Tordroid</a>. More games on <a href="https://games.tordroid.com/">games.tordroid.com</a>.</sub></p>
