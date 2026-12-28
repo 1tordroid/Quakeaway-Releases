@@ -1,17 +1,26 @@
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/look/q-hero.webp"><img src="docs/look/q-hero-move.webp" width="100%" alt="Quakeaway. Turn around, or be next. A black hole bends the houses at the end of a street in Bayline, and a fault splits the picture."></picture></p>
 
 <p align="center">
-  <img src="https://tordroid.com/b/status-in%20testing-ff4f3f?style=flat&labelColor=1f272d" alt="status: in testing">
+  <img src="https://tordroid.com/b/version-4.5.7%20test%20build-ff4f3f?style=flat&labelColor=1f272d" alt="version: 4.5.7 test build">
   <img src="https://tordroid.com/b/Android-8%2B-e9b872?style=flat&labelColor=1f272d" alt="Android: 8+">
   <img src="https://tordroid.com/b/plays-offline-e9b872?style=flat&labelColor=1f272d" alt="plays: offline">
   <img src="https://tordroid.com/b/account-none-e9b872?style=flat&labelColor=1f272d" alt="account: none">
+  <img src="https://tordroid.com/badge/quakeaway.svg" alt="Downloads till date">
 </p>
 
 You are driving home. The road in front of you folds up, the houses bend, and a parked car leaves the ground. Quakeaway is a driving game for Android in which the city falls and you get out of it: by car, on foot, by boat or by helicopter.
 
-**[The cities](#six-cities-to-outrun)** · **[What happens](#the-city-falls-you-get-out)** · **[Ways to play](#how-do-you-want-to-play)** · **[Your phone](#your-phone)** · **[Features](FEATURES.md)** · **[Changelog](CHANGELOG.md)**
+**[Download](#get-the-test-build)** · **[The cities](#six-cities-to-outrun)** · **[What happens](#the-city-falls-you-get-out)** · **[Ways to play](#how-do-you-want-to-play)** · **[Your phone](#your-phone)** · **[Features](FEATURES.md)** · **[Changelog](CHANGELOG.md)**
 
-> **Still in testing.** The finished game will appear under [Releases](https://github.com/1tordroid/Quakeaway-Releases/releases).
+## Get the test build
+
+| | Quakeaway | Quakeaway Nightly |
+|---|---|---|
+| | <img src="docs/look/icon.webp" width="88" alt="Red icon with a cracked Q"> | <img src="docs/look/icon-nightly.webp" width="88" alt="Night blue icon with a cracked Q"> |
+| What it is | The game | The unstable testing version. New things come here first, and they may break |
+| Download | [**Quakeaway 4.5.7**](https://github.com/1tordroid/Quakeaway-Releases/releases/download/v4.5.7-test1/Quakeaway-4.5.7.apk), 126 MB | [**Nightly 4.5.7**](https://github.com/1tordroid/Quakeaway-Releases/releases/download/v4.5.7-test1/Quakeaway-Nightly-4.5.7.apk), 126 MB |
+
+Both are test builds. They can stand side by side on one phone, each with its own progress. [What is new in 4.5.7](https://github.com/1tordroid/Quakeaway-Releases/releases/tag/v4.5.7-test1)
 
 ## Six cities to outrun
 
@@ -50,6 +59,14 @@ Easy, Normal or Hard. In Travel you choose the gravity too: Earth, the Moon, Mar
 <br>
 
 Outcrop, Tremor, Solaris, Gravel Fox, Tuk Turbo, Ridgeback, Bronze Bull, Comet 61, Razor E, Heron GT and Arrow One, from a three-wheeler to a racing single-seater. You earn coins by playing.
+
+</details>
+
+<details>
+<summary><b>The Store: spend the coins you win</b></summary>
+<br>
+
+13 characters, 8 jackets and 4 colour sets for the menus. After a wreck, coins also let you go on with the same challenge.
 
 </details>
 
