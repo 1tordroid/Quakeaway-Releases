@@ -1,10 +1,10 @@
 # Quakeaway features
 
-Version 4.5.3, in testing. Android 8 or newer, 64-bit ARM.
+In testing. Android 8 or newer, 64-bit ARM.
 
 ## World
 - Six cities: Bayline, Suryanagar, Hoshima, Valdoro, Nordvik and Zahra
-- Each is a map without an end, by day and by night
+- Each by day and by night
 - What you break stays broken when you come back
 - Portals on the road lead to the other cities
 
