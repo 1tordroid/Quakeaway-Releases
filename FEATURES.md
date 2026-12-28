@@ -10,6 +10,7 @@ Version 4.5.3, in testing. Android 8 or newer, 64-bit ARM.
 
 ## Disasters
 - Black holes that bend the city around them, the same number in every difficulty
+- White holes that throw you out
 - Tornadoes, meteor showers and lava
 - Tsunamis, rising rivers and cloudbursts
 - Quakes that split the ground and bring down houses and bridges

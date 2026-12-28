@@ -16,7 +16,7 @@
 
 <p align="center"><img src="screenshots/opening.webp" width="100%" alt="Moving picture: a black hole opens in a night street in Hoshima and bends the buildings around it"></p>
 
-Black holes open in the middle of the road. They bend the light, tear houses apart piece by piece and pull in cars, lamps and trees. Get too close and you are next. Pass at the right distance and one throws you onwards.
+Black holes open in the middle of the road. They bend the light, tear houses apart piece by piece and pull in cars, lamps and trees. Get too close and you are next. White holes do the opposite: touch one and it throws you out.
 
 ## Six cities
 
