@@ -1,64 +1,56 @@
-<p align="center"><img src="screenshots/banner.webp" width="100%" alt="Quakeaway: a black hole opens at the end of a snowy street in Nordvik"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/q-hero-dark.webp"><img src="docs/look/q-hero-light.webp" width="100%" alt="Quakeaway. The street just opened. A black hole bends the houses at the end of a street."></picture></p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/version-4.5.3_in_testing-c81860?style=for-the-badge" alt="Version 4.5.3, in testing">
-<img src="https://img.shields.io/badge/Android-8_or_newer-1f272d?style=for-the-badge" alt="Android 8 or newer">
-<img src="https://img.shields.io/badge/plays-offline-1f272d?style=for-the-badge" alt="Plays offline">
+  <img src="https://tordroid.com/b/version-4.5.3%20in%20testing-ffb13d?style=flat&labelColor=1b1206" alt="version: 4.5.3 in testing">
+  <img src="https://tordroid.com/b/Android-8%2B-ffb13d?style=flat&labelColor=1b1206" alt="Android: 8+">
+  <img src="https://tordroid.com/b/plays-offline-ffb13d?style=flat&labelColor=1b1206" alt="plays: offline">
 </p>
 
-<h3 align="center">The city is falling. Drive, run, swim or fly out of it.</h3>
+You are driving home. The road in front of you folds up, the houses bend, and a parked car leaves the ground. **Turn around, or be next.** Quakeaway is a driving game for Android in which the city falls and you get out of it: by car, on foot, by boat or by helicopter.
 
-<p align="center"><a href="#six-cities">Cities</a> · <a href="#what-comes-at-you">Disasters</a> · <a href="#ways-to-play">Ways to play</a> · <a href="#garage">Garage</a> · <a href="#your-phone">Your phone</a> · <a href="FEATURES.md">All features</a> · <a href="CHANGELOG.md">Changelog</a></p>
+> **Not out yet.** Version 4.5.3 is being tested. The download will appear under [Releases](https://github.com/1tordroid/Quakeaway-Releases/releases).
 
-> **Download:** version 4.5.3 is being tested. The APK will appear under [Releases](https://github.com/1tordroid/Quakeaway-Releases/releases).
+## Six cities to outrun
 
-## The street opens
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/q-cities-dark.webp"><img src="docs/look/q-cities-light.webp" width="100%" alt="Black holes in Bayline, Suryanagar, Hoshima, Valdoro, Nordvik and Zahra, one after the other"></picture></p>
 
-<p align="center"><img src="screenshots/opening.webp" width="100%" alt="Moving picture: a black hole opens in a night street in Hoshima and bends the buildings around it"></p>
-
-Black holes open in the middle of the road. They bend the light, tear houses apart piece by piece and pull in cars, lamps and trees. Get too close and you are next. White holes do the opposite: touch one and it throws you out.
-
-## Six cities
-
-<p align="center"><img src="screenshots/cities.webp" width="100%" alt="Bayline, Suryanagar, Hoshima, Valdoro, Nordvik and Zahra"></p>
-
-| City | What it is |
+| By the water | Inland |
 |---|---|
-| **Bayline** | Harbour city of brick streets and glass towers |
-| **Suryanagar** | City of bazaars, pink stone and chai stalls |
-| **Hoshima** | Neon port with a rail line above the streets |
-| **Valdoro** | Old town of cobbles, shutters and church bells |
-| **Nordvik** | Snow harbour with timber houses |
-| **Zahra** | Desert megacity over golden sand |
+| **Bayline:** brick streets and glass towers | **Suryanagar:** bazaars, pink stone and chai stalls |
+| **Hoshima:** neon, and a rail line above the street | **Valdoro:** cobbles, shutters and church bells |
+| **Nordvik:** snow and timber houses | **Zahra:** a megacity over golden sand |
 
-Each one is a map without an end, by day and by night. What you break stays broken when you come back.
+No map ends. What you break stays broken when you come back.
 
-## What comes at you
+## What can happen on the way
 
-<p align="center"><img src="screenshots/tornado.webp" width="100%" alt="A tornado comes down the main road in Bayline"></p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/q-tornado-dark.webp"><img src="docs/look/q-tornado-light.webp" width="400" alt="A tornado takes the main road in Bayline"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/q-heli-dark.webp"><img src="docs/look/q-heli-light.webp" width="400" alt="Leave the car, take the helicopter: over the roofs of Valdoro"></picture>
+</p>
 
-- **Black holes**, as many in Easy as in Hard
-- **Tornadoes** that lift what they pass over
-- **Meteor showers**, with a red ring where each one will land
-- **Lava** that melts the road
-- **Tsunamis**, rising rivers and cloudbursts that fill the streets
-- **Quakes** that split the ground and bring down houses and bridges
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/q-snow-dark.webp"><img src="docs/look/q-snow-light.webp" width="400" alt="Outrun it on snow: a drive in Nordvik"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/q-night-dark.webp"><img src="docs/look/q-night-light.webp" width="400" alt="Or by night, under neon: a drive in Hoshima"></picture>
+</p>
 
-## You are not tied to the car
+<sub>The game drew all pictures on this page itself, on a computer at high quality. They are not phone screenshots, so it can look simpler on a phone.</sub>
 
-<p align="center"><img src="screenshots/helicopter.webp" width="100%" alt="The helicopter over the roofs of Valdoro"></p>
-
-Get out whenever you like. Walk, sprint, swim, take a boat, drive the train, or fly a helicopter over the whole city. People on the street learn from how you treat them, and still remember it after you press Resume.
-
-## Ways to play
-
-| Mode | What you do |
+| It comes at you | You get away |
 |---|---|
-| **Classic** | Drive freely, with challenges on the way |
-| **Arcade** | Stunt missions, one after the other. Keep the stunts coming and the combo grows to 10 |
-| **Crumple** | Crash as hard as you like. The car bends and drives on |
+| **Black holes** bend the street and pull you in. White holes throw you out | **Drive** one of eleven vehicles, from a three-wheeler to a racing single-seater |
+| **Tornadoes** lift what they pass over | **Fly** a helicopter over the whole city |
+| **Meteors** land where a red ring shows. **Quakes** split the ground | **Run.** You can leave the car whenever you like |
+| **Lava** melts the road | **Take the train,** and drive it |
+| **Tsunamis and floods** fill the streets | **Swim,** or take a boat |
 
-Easy, Normal or Hard. And in Travel you choose the gravity: Earth, the Moon, Mars or Jupiter.
+## How do you want to play?
+
+| Classic | Arcade | Crumple |
+|---|---|---|
+| Drive freely, with challenges on the way | Stunt missions. Keep them coming and the combo grows to 10 | Crash as hard as you like. The car bends and drives on |
+
+Easy, Normal or Hard. In Travel you choose the gravity too: Earth, the Moon, Mars or Jupiter.
 
 ## Garage
 
