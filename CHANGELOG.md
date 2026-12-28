@@ -25,7 +25,7 @@ Quakeaway Trial has ended, and Nightly takes its place. The Update button in the
 - The buttons in Travel also work from the real highway.
 - Jackets that you buy show on your character again.
 
-## 4.5.5 (test build, 28 December 2026)
+## 4.5.5 and 4.5.4 (test builds, 28 December 2026)
 
 **New**
 
