@@ -1,0 +1,33 @@
+# Quakeaway features
+
+Version 4.5.3, in testing. Android 8 or newer, 64-bit ARM.
+
+## World
+- Six cities: Bayline, Suryanagar, Hoshima, Valdoro, Nordvik and Zahra
+- Each is a map without an end, by day and by night
+- What you break stays broken when you come back
+- Portals on the road lead to the other cities
+
+## Disasters
+- Black holes that bend the city around them, the same number in every difficulty
+- Tornadoes, meteor showers and lava
+- Tsunamis, rising rivers and cloudbursts
+- Quakes that split the ground and bring down houses and bridges
+
+## Getting around
+- Eleven vehicles in the garage
+- Walk, sprint and swim
+- Boats, trains and a helicopter
+
+## Ways to play
+- Classic, Arcade and Crumple
+- Easy, Normal and Hard
+- Gravity of Earth, the Moon, Mars or Jupiter
+
+## People
+- They learn from how you treat them and remember it after Resume
+
+## Offline
+- No internet and no account needed to play
+
+See the [changelog](CHANGELOG.md) for what is new.
