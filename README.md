@@ -4,7 +4,6 @@
 <img src="https://img.shields.io/badge/version-4.5.3_in_testing-c81860?style=for-the-badge" alt="Version 4.5.3, in testing">
 <img src="https://img.shields.io/badge/Android-8_or_newer-1f272d?style=for-the-badge" alt="Android 8 or newer">
 <img src="https://img.shields.io/badge/plays-offline-1f272d?style=for-the-badge" alt="Plays offline">
-<img src="https://img.shields.io/github/downloads/1tordroid/Quakeaway-Releases/total?style=for-the-badge&color=1f272d&label=downloads" alt="Total downloads">
 </p>
 
 <h3 align="center">The city is falling. Drive, run, swim or fly out of it.</h3>
