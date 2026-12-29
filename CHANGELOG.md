@@ -1,5 +1,18 @@
 # Changelog
 
+## 4.5.8 Nightly (untested test build, 29 December 2026)
+
+Only Quakeaway Nightly. It has not been started on a real phone yet, and nobody has to update to it.
+
+**New**
+
+- When a Nightly is too old to play, the update page downloads the new one by itself. A View source button opens the releases page.
+
+**Improved**
+
+- Messages such as "You got away" and "That was close" stand in the sky now, small, and leave the road free.
+- The race clock and the jump distance moved to the right side.
+
 ## 4.5.7 (test build, 29 December 2026)
 
 Test builds. There are two files: **Quakeaway** is the game, **Quakeaway Nightly** is the newest test version under its own name and icon. They can stand side by side on one phone.
