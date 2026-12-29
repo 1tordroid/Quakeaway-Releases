@@ -10,7 +10,7 @@
 
 You are driving home. The road in front of you folds up, the houses bend, and a parked car leaves the ground. Quakeaway is a driving game for Android in which the city falls and you get out of it: by car, on foot, by boat or by helicopter.
 
-**[Join the test](#join-the-test-on-google-play)** · **[The cities](#six-cities-to-outrun)** · **[What happens](#the-city-falls-you-get-out)** · **[Ways to play](#how-do-you-want-to-play)** · **[Your phone](#your-phone)** · **[Features](FEATURES.md)** · **[Changelog](CHANGELOG.md)**
+**[Join the test](#join-the-test-on-google-play)** · **[The cities](#six-cities-to-outrun)** · **[What happens](#the-city-falls-you-get-out)** · **[On foot](#you-are-not-tied-to-the-car)** · **[Ways to play](#how-do-you-want-to-play)** · **[Your phone](#your-phone)** · **[Features](FEATURES.md)** · **[Changelog](CHANGELOG.md)**
 
 ## Join the test on Google Play
 
@@ -23,7 +23,7 @@ Quakeaway is in a closed test on Google Play, and every tester helps. Two steps,
 
 Already have Quakeaway from GitHub? Do not uninstall it, or your progress is lost.
 
-<sub>For test builds, [view GitHub](https://github.com/1tordroid/Quakeaway-Releases/releases): Quakeaway Nightly, the unstable testing version, is a separate app with its own progress. VirusTotal, 28 December 2026: 0 of 67 scanners flagged it. [Changelog](CHANGELOG.md)</sub>
+<sub>Untested test build: [Quakeaway Nightly 4.5.8](https://github.com/1tordroid/Quakeaway-Releases/releases/tag/v4.5.8-test1), a separate app with its own progress. VirusTotal, 28 December 2026: 0 of 67 scanners flagged the 4.5.7 file. [Changelog](CHANGELOG.md)</sub>
 
 ## Six cities to outrun
 
@@ -46,6 +46,18 @@ Portals on the road lead from one to the next, and what you break stays broken w
 | **Meteors** land where a red ring shows. **Quakes** split the ground | **Run.** You can leave the car whenever you like |
 | **Lava** melts the road | **Take the train,** and drive it |
 | **Tsunamis and floods** fill the streets | **Swim,** or take a boat |
+
+<p align="center"><img src="docs/look/q-line.webp" width="100%" alt=""></p>
+
+## You are not tied to the car
+
+| On foot | |
+|---|---|
+| **Run and climb** | Leave the car anywhere. Run, sprint, swim, or climb a house wall up to the roof |
+| **Jump** | Step off a tall roof or out of a helicopter, and open your parachute |
+| **Fly** | Find a helicopter in the city, get in and fly it over the houses |
+| **Fire** | A pulse gun and rockets for what comes after you, on foot or from the car |
+| **Hold on** | A black hole pulls? Tie yourself to a tree |
 
 <p align="center"><img src="docs/look/q-line.webp" width="100%" alt=""></p>
 

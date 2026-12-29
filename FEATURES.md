@@ -18,6 +18,10 @@ Version 4.5.7, test build. Android 8 or newer, 64-bit ARM.
 ## Getting around
 - Eleven vehicles in the garage
 - Walk, sprint and swim
+- Climb house walls up to the roof
+- Jump off a roof or out of a helicopter and open a parachute
+- Fire a pulse gun or rockets, on foot or from the car
+- Tie yourself to a tree when a black hole pulls
 - Boats, trains and a helicopter
 - Long bridges over the sea between the cities
 
