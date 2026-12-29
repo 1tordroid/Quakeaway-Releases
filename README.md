@@ -20,7 +20,7 @@ You are driving home. The road in front of you folds up, the houses bend, and a 
 | What it is | The game | The unstable testing version. New things come here first, and they may break |
 | Download | [**Quakeaway 4.5.7**](https://github.com/1tordroid/Quakeaway-Releases/releases/download/v4.5.7-test1/Quakeaway-4.5.7.apk), 126 MB | [**Nightly 4.5.7**](https://github.com/1tordroid/Quakeaway-Releases/releases/download/v4.5.7-test1/Quakeaway-Nightly-4.5.7.apk), 126 MB |
 
-**Closed test on Google Play.** Quakeaway is also in a closed test on Google Play, for members of our tester group only. Join the group [docalto-testers](https://groups.google.com/g/docalto-testers) first, then open [the Quakeaway test page](https://play.google.com/apps/testing/com.tordroid.quakeaway) with the same Google account. Not in the group? Use the downloads above. Nightly is only here on GitHub.
+**Closed test on Google Play.** Quakeaway is also in a closed test on Google Play, for members of our tester group only. Join the group [docalto-testers](https://groups.google.com/g/docalto-testers) first, then open [the Quakeaway test page](https://play.google.com/apps/testing/com.tordroid.quakeaway) with the same Google account. Not in the group? Use the downloads above. Already have Quakeaway from GitHub? Do not uninstall it, or your progress is lost. Nightly is only here on GitHub.
 
 Both are test builds. They can stand side by side on one phone, each with its own progress. VirusTotal, 28 December 2026: 0 of 67 scanners flagged either file. [What is new in 4.5.7](https://github.com/1tordroid/Quakeaway-Releases/releases/tag/v4.5.7-test1)
 
