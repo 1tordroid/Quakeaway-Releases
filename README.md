@@ -23,7 +23,7 @@ Quakeaway is in a closed test on Google Play, and every tester helps. Two steps,
 
 Already have Quakeaway from GitHub? Do not uninstall it, or your progress is lost.
 
-<sub>Untested test build: [Quakeaway Nightly 4.5.8](https://github.com/1tordroid/Quakeaway-Releases/releases/tag/v4.5.8-test1), a separate app with its own progress. VirusTotal, 29 December 2026: 0 of 67 scanners flagged it. [Changelog](CHANGELOG.md)</sub>
+<sub>Untested test build: [Quakeaway Nightly 4.5.9](https://github.com/1tordroid/Quakeaway-Releases/releases/tag/v4.5.9-test1), a separate app with its own progress. It fixes a picture that stood still on some phones. VirusTotal, 29 December 2026: 0 of 67 scanners flagged it. [Changelog](CHANGELOG.md)</sub>
 
 ## Six cities to outrun
 
