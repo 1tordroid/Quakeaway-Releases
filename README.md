@@ -16,11 +16,10 @@ You are driving home. The road in front of you folds up, the houses bend, and a 
 
 <img src="docs/look/icon.webp" width="88" align="right" alt="Red icon with a cracked Q">
 
-Quakeaway is in a closed test on Google Play, and every tester helps. Follow the steps in this order, with the same Google account as on your phone:
+Quakeaway is in a closed test on Google Play, and every tester helps. Two steps, with the same Google account:
 
-1. **[Join the group](https://groups.google.com/g/docalto-testers)**. Tap "Join group" there and accept.
-2. **[Become a tester](https://play.google.com/apps/testing/com.tordroid.quakeaway)**. This page only lets you in after step 1.
-3. **[Install Quakeaway from Google Play](https://play.google.com/store/apps/details?id=com.tordroid.quakeaway)**. This page opens only after step 2.
+1. **[Join the test here](https://groups.google.com/g/docalto-testers)**. Tap "Join group". Already joined? It says "No conversations yet": go to 2.
+2. **[Become a tester here, download on Play Store](https://play.google.com/apps/testing/com.tordroid.quakeaway)**
 
 Already have Quakeaway from GitHub? Do not uninstall it, or your progress is lost.
 
