@@ -1,7 +1,7 @@
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/look/q-hero.webp"><img src="docs/look/q-hero-move.webp" width="100%" alt="Quakeaway. Turn around, or be next. A black hole bends the houses at the end of a street in Bayline, and a fault splits the picture."></picture></p>
 
 <p align="center">
-  <img src="https://tordroid.com/b/version-4.5.7%20test%20build-ff4f3f?style=flat&labelColor=1f272d" alt="version: 4.5.7 test build">
+  <img src="https://tordroid.com/b/version-4.5.7%20closed%20test-ff4f3f?style=flat&labelColor=1f272d" alt="version: 4.5.7, closed test">
   <img src="https://tordroid.com/b/Android-8%2B-e9b872?style=flat&labelColor=1f272d" alt="Android: 8+">
   <img src="https://tordroid.com/b/plays-offline-e9b872?style=flat&labelColor=1f272d" alt="plays: offline">
   <img src="https://tordroid.com/b/account-none-e9b872?style=flat&labelColor=1f272d" alt="account: none">
@@ -10,19 +10,21 @@
 
 You are driving home. The road in front of you folds up, the houses bend, and a parked car leaves the ground. Quakeaway is a driving game for Android in which the city falls and you get out of it: by car, on foot, by boat or by helicopter.
 
-**[Download](#get-the-test-build)** · **[The cities](#six-cities-to-outrun)** · **[What happens](#the-city-falls-you-get-out)** · **[Ways to play](#how-do-you-want-to-play)** · **[Your phone](#your-phone)** · **[Features](FEATURES.md)** · **[Changelog](CHANGELOG.md)**
+**[Join the test](#join-the-test-on-google-play)** · **[The cities](#six-cities-to-outrun)** · **[What happens](#the-city-falls-you-get-out)** · **[Ways to play](#how-do-you-want-to-play)** · **[Your phone](#your-phone)** · **[Features](FEATURES.md)** · **[Changelog](CHANGELOG.md)**
 
-## Get the test build
+## Join the test on Google Play
 
-| | Quakeaway | Quakeaway Nightly |
-|---|---|---|
-| | <img src="docs/look/icon.webp" width="88" alt="Red icon with a cracked Q"> | <img src="docs/look/icon-nightly.webp" width="88" alt="Night blue icon with a cracked Q"> |
-| What it is | The game | The unstable testing version. New things come here first, and they may break |
-| Download | [**Quakeaway 4.5.7**](https://github.com/1tordroid/Quakeaway-Releases/releases/download/v4.5.7-test1/Quakeaway-4.5.7.apk), 126 MB | [**Nightly 4.5.7**](https://github.com/1tordroid/Quakeaway-Releases/releases/download/v4.5.7-test1/Quakeaway-Nightly-4.5.7.apk), 126 MB |
+<img src="docs/look/icon.webp" width="88" align="right" alt="Red icon with a cracked Q">
 
-**Closed test on Google Play.** Quakeaway is also in a closed test on Google Play, for members of our tester group only. Join the group [docalto-testers](https://groups.google.com/g/docalto-testers) first, then open [the Quakeaway test page](https://play.google.com/apps/testing/com.tordroid.quakeaway) with the same Google account. Not in the group? Use the downloads above. Already have Quakeaway from GitHub? Do not uninstall it, or your progress is lost. Nightly is only here on GitHub.
+Quakeaway is in a closed test on Google Play, and every tester helps. Follow the steps in this order, with the same Google account as on your phone:
 
-Both are test builds. They can stand side by side on one phone, each with its own progress. VirusTotal, 28 December 2026: 0 of 67 scanners flagged either file. [What is new in 4.5.7](https://github.com/1tordroid/Quakeaway-Releases/releases/tag/v4.5.7-test1)
+1. **[Join the group](https://groups.google.com/g/docalto-testers)**. Tap "Join group" there and accept.
+2. **[Become a tester](https://play.google.com/apps/testing/com.tordroid.quakeaway)**. This page only lets you in after step 1.
+3. **[Install Quakeaway from Google Play](https://play.google.com/store/apps/details?id=com.tordroid.quakeaway)**. This page opens only after step 2.
+
+Already have Quakeaway from GitHub? Do not uninstall it, or your progress is lost.
+
+<sub>For test builds, [view GitHub](https://github.com/1tordroid/Quakeaway-Releases/releases): Quakeaway Nightly, the unstable testing version, is a separate app with its own progress. VirusTotal, 28 December 2026: 0 of 67 scanners flagged it. [Changelog](CHANGELOG.md)</sub>
 
 ## Six cities to outrun
 
