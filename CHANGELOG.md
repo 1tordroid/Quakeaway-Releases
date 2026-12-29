@@ -1,5 +1,17 @@
 # Changelog
 
+## 4.5.9 Nightly (test build, 29 December 2026)
+
+Only Quakeaway Nightly. It was tried on one phone, a OnePlus Nord 4. Nobody has to update to it, but if your screen stands still, please do.
+
+**Fixed**
+
+- On some phones the picture stood still right after the start while the game ran on. It keeps moving now.
+
+**Known**
+
+- In big cities the game can still run slowly on mid-range phones. That is being worked on.
+
 ## 4.5.8 Nightly (untested test build, 29 December 2026)
 
 Only Quakeaway Nightly. It has not been started on a real phone yet, and nobody has to update to it.
