@@ -1,4 +1,5 @@
-<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/look/q-hero.webp"><img src="docs/look/q-hero-move.webp" width="100%" alt="Quakeaway. Turn around, or be next. A black hole bends the houses at the end of a street in Bayline, and a fault splits the picture."></picture></p>
+<p align="center"><a href="https://games.tordroid.com/games/quakeaway/"><img src="docs/look/overview.webp" width="100%" alt="Quakeaway at a glance: the street folds up, fly out of it, drive in snow, outrun a tornado, six cities, 11 vehicles, play without internet"></a></p>
+<p align="center"><sub>Pictures drawn by the game on a computer. The one marked OnePlus 12 is from the phone.</sub></p>
 
 <p align="center">
   <img src="https://tordroid.com/b/version-4.5.7%20closed%20test-ff4f3f?style=flat&labelColor=1f272d" alt="version: 4.5.7, closed test">
@@ -12,8 +13,7 @@ You are driving home. The road in front of you folds up, the houses bend, and a 
 
 **[Join the test](#join-the-test-on-google-play)** · **[The cities](#six-cities-to-outrun)** · **[What happens](#the-city-falls-you-get-out)** · **[On foot](#you-are-not-tied-to-the-car)** · **[Ways to play](#how-do-you-want-to-play)** · **[Your phone](#your-phone)** · **[Features](FEATURES.md)** · **[Changelog](CHANGELOG.md)**
 
-<p align="center"><img src="docs/look/overview.webp" width="100%" alt="Quakeaway at a glance: the street folds up, fly out of it, drive in snow, outrun a tornado, six cities, 11 vehicles, play without internet"></p>
-<p align="center"><sub>Pictures drawn by the game on a computer. The one marked OnePlus 12 is from the phone.</sub></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/look/q-hero.webp"><img src="docs/look/q-hero-move.webp" width="100%" alt="Quakeaway. Turn around, or be next. A black hole bends the houses at the end of a street in Bayline, and a fault splits the picture."></picture></p>
 
 ## Join the test on Google Play
 
