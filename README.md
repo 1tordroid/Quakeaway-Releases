@@ -106,7 +106,7 @@ The game sends nothing about you. When it is online it reads one small file from
 
 ## Questions
 
-Write on [Telegram](https://t.me/Tordroid_admin) or open an [issue](https://github.com/1tordroid/Quakeaway-Releases/issues). The people, cars and movements made by others are credited in the game, on its Licences page.
+News comes in the [Telegram channel](https://t.me/TordroidGames). Write on [Telegram](https://t.me/Tordroid_admin) or open an [issue](https://github.com/1tordroid/Quakeaway-Releases/issues). The people, cars and movements made by others are credited in the game, on its Licences page.
 
 <p align="center"><img src="docs/look/q-line.webp" width="100%" alt=""></p>
 
