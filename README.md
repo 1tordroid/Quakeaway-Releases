@@ -90,7 +90,7 @@ Outcrop, Tremor, Solaris, Gravel Fox, Tuk Turbo, Ridgeback, Bronze Bull, Comet 6
 
 ## Your phone
 
-<p align="center"><img src="docs/look/q-phone.webp" width="100%" alt="Three real screens of version 4.5.7 on a OnePlus 12: a jump clear of a black hole, a wet city street and a road with palm trees"></p>
+<p align="center"><img src="docs/look/q-phone.webp" width="100%" alt="Three real screens on a OnePlus 12: a jump clear of a black hole, a wet city street and a road with palm trees"></p>
 
 | | |
 |---|---|
